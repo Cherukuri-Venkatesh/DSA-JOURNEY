@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/0392-is-subsequence) |
+| [0412-fizz-buzz](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0443-string-compression](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/0443-string-compression) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/0067-add-binary) |
+| [0412-fizz-buzz](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/0412-fizz-buzz) |
 | [1920-build-array-from-permutation](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/1929-concatenation-of-array) |
 ## Math
@@ -163,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/0342-power-of-four) |
+| [0412-fizz-buzz](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/0412-fizz-buzz) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Dynamic Programming
 |  |
