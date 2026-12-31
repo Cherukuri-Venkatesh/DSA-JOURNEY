@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1991-find-the-middle-index-in-array](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/1991-find-the-middle-index-in-array) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/3731-find-missing-elements) |
+| [3919-minimum-cost-to-move-between-indices](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/3919-minimum-cost-to-move-between-indices) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/1732-find-the-highest-altitude) |
 | [1991-find-the-middle-index-in-array](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/1991-find-the-middle-index-in-array) |
+| [3919-minimum-cost-to-move-between-indices](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/3919-minimum-cost-to-move-between-indices) |
 ## Hash Table
 |  |
 | ------- |
@@ -390,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0334-increasing-triplet-subsequence](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/0334-increasing-triplet-subsequence) |
+| [3919-minimum-cost-to-move-between-indices](https://github.com/Cherukuri-Venkatesh/DSA-JOURNEY/tree/master/3919-minimum-cost-to-move-between-indices) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
